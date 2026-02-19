@@ -1,0 +1,7 @@
+{
+  "name": "JARVIS X - Cybernetic Voice Assistant",
+  "description": "A high-performance real-time voice assistant with a cyberpunk terminal UI, powered by Gemini 2.5 Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
